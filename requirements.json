@@ -1,0 +1,45 @@
+{
+  "project_name": "نظام إدارة المواد الغذائية (إمداد، استهلاك، تخزين)",
+  "project_type": "inventory_management_system",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "مواد غذائية",
+    "إمدادات",
+    "تخزين"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_materials",
+    "add_material",
+    "list_supplies",
+    "add_supply",
+    "list_storage",
+    "add_storage"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login"
+    ],
+    "user": [
+      "index",
+      "login",
+      "list_materials",
+      "list_supplies",
+      "list_storage"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "list_materials",
+      "add_material",
+      "list_supplies",
+      "add_supply",
+      "list_storage",
+      "add_storage"
+    ]
+  }
+}
